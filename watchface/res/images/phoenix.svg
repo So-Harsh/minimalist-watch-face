@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist golden phoenix rising from a single flame -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Flame base -->
+    <path d="M26 44 Q22 36 28 32 Q34 36 38 44" stroke="#ffb300" stroke-width="3" opacity="0.9"/>
+    <path d="M28 32 Q30 26 34 24 Q38 26 40 32" stroke="#ff8c00" stroke-width="2.5" opacity="0.85"/>
+    <!-- Body -->
+    <path d="M34 24 Q30 20 28 24 Q30 28 34 24" stroke="#ffb300" stroke-width="2.5" fill="#ffb300" fill-opacity="0.15"/>
+    <!-- Wings sweeping up -->
+    <path d="M28 24 Q20 16 24 10 Q28 14 32 10 Q36 14 40 10 Q44 16 36 24" stroke="#ffb300" stroke-width="2.5" opacity="0.9"/>
+    <path d="M26 22 Q20 18 22 12 Q26 16 Q30 12 32 18 Q34 12 38 22" stroke="#ff8c00" stroke-width="2" opacity="0.8"/>
+    <!-- Head + crest -->
+    <circle cx="32" cy="8" r="3" fill="#ffb300"/>
+    <path d="M32 5 Q32 0 36 2" stroke="#ff8c00" stroke-width="2.5"/>
+    <!-- Tail feathers trailing down -->
+    <path d="M34 24 Q30 30 32 36 Q34 32 36 38" stroke="#ff8c00" stroke-width="2.5" opacity="0.75"/>
+    <path d="M30 24 Q26 30 28 36 Q30 34 32 38" stroke="#ffb300" stroke-width="2" opacity="0.7"/>
+  </g>
+</svg>

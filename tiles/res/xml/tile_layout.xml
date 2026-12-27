@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ProtoLayout for the Minimalist watch face tile. Swipe to this from the watch face. -->
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+  <refreshSchedule>
+    <intervalMs value="300000"/>
+  </refreshSchedule>
+
+  <deviceParameterSet name="default">
+    <deviceParameter name="com.android.wearable.deviceparameter.SCREEN_SHAPE"
+                     values="ROUND"/>
+  </deviceParameterSet>
+
+  <node xsi:type="androidx.wear.protolayout.LayoutElementBuilders$Column"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        width="expand"
+        height="expand"
+        verticalAlignment="center"
+        horizontalAlignment="center">
+
+    <modifiers>
+      <padding start="12dp" top="12dp" end="12dp" bottom="12dp"/>
+    </modifiers>
+
+    <!-- Date -->
+    <node xsi:type="androidx.wear.protolayout.LayoutElementBuilders$Text"
+          contentDescription="Current date"
+          text="%s"
+          fontSize="20sp"
+          weight="1"
+          horizontalAlignment="start"/>
+
+    <!-- Steps -->
+    <node xsi:type="androidx.wear.protolayout.LayoutElementBuilders$Text"
+          contentDescription="Daily steps"
+          text="%s steps"
+          fontSize="20sp"
+          weight="1"
+          horizontalAlignment="center"/>
+
+    <!-- Battery -->
+    <node xsi:type="androidx.wear.protolayout.LayoutElementBuilders$Text"
+          contentDescription="Battery level"
+          text="%%"
+          fontSize="20sp"
+          weight="1"
+          horizontalAlignment="end"/>
+
+  </node>
+
+</layout>

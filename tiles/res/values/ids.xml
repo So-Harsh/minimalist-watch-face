@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <item name="tile_id" type="id"/>
+  <item name="date_text" type="id"/>
+  <item name="steps_text" type="id"/>
+  <item name="battery_text" type="id"/>
+  <item name="open_face_action" type="id"/>
+</resources>
